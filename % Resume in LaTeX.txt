@@ -1,0 +1,155 @@
+% Resume in LaTeX
+% Author: Tarak Khurana (ATS-Optimized for Zscaler Softech India Pvt. Ltd.)
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-0.6in}
+\addtolength{\textheight}{1.1in}
+
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+\titleformat{\section}{
+  \vspace{-6pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-6pt}]
+
+\pdfgentounicode=1
+
+\newcommand{\resumeItem}[1]{\item\small{#1 \vspace{-3pt}}}
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+  \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+    \textbf{#1} & #2 \\
+    \textit{\small#3} & \textit{\small #4} \\
+  \end{tabular*}\vspace{-5pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+  \item
+  \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+    \small#1 & #2 \\
+  \end{tabular*}\vspace{-5pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]} 
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-6pt}}
+
+\begin{document}
+
+\begin{center}
+  \textbf{\Huge \scshape Tarak Khurana} \\ \vspace{1pt}
+  \small \href{mailto:Tarakkhurana29@gmail.com}{\underline{Tarakkhurana29@gmail.com}} $|$ 
+  \href{https://www.linkedin.com/in/tarak-khurana/}{\underline{LinkedIn}} $|$ 
+  \href{https://leetcode.com/u/tarak_29/}{\underline{LeetCode}} $|$ 
+  \href{https://github.com/Tarak2903}{\underline{GitHub}}
+\end{center}
+
+% =====================
+
+
+% =====================
+% =====================
+\section{Education}
+\resumeSubHeadingListStart
+  \resumeSubheading
+    {Chandigarh University, Gharuan, Punjab, India}{2023 -- 2027}
+    {B.E. in Computer Science and Engineering; \textbf{CGPA: 8.48}}{}
+  \resumeSubheading
+    {M.A.S.D Public School, Panipat, Haryana, India}{2020 -- 2023}
+    {Class XII (CBSE): \textbf{96\%} \hspace{1cm} Class X (CBSE): \textbf{98.8\%}}{}
+\resumeSubHeadingListEnd
+
+% =====================
+\section{Skills}
+\resumeSubHeadingListStart
+  \resumeItem{\textbf{Languages:} Java, C++, JavaScript}
+  \resumeItem{\textbf{Web Development:} Spring Boot, Spring Security, Spring Data JPA, Spring AI, REST APIs, React, API Design \& Documentation (Swagger)}
+  \resumeItem{\textbf{Databases:} MySQL}
+  \resumeItem{\textbf{Tools:} Git, GitHub, Maven, Swagger, Postman, Docker}
+  \resumeItem{\textbf{Concepts:} Data Structures \& Algorithms, Computer Networks, Operating System}
+  \resumeItem{\textbf{Competitive Programming:} Solved \textbf{1000+} problems across LeetCode and GeeksforGeeks; LeetCode rating: \textbf{ Knight 1883}}
+  \resumeItem{\textbf{Collaboration \& Leadership:} Led teams during internship and university initiatives, collaborated across roles, mentored peers, and organized technical events}
+\resumeSubHeadingListEnd
+
+% =====================
+\section{Experience}
+\resumeSubHeadingListStart
+  \resumeSubheading
+    {Intern}{Nov 2024 -- Dec 2024}
+    {IIIT Bhopal}{}
+  \resumeItemListStart
+    \resumeItem{Led a team of \textbf{2} to design and prototype a real-time \textbf{health monitoring web application}.}
+    \resumeItem{Integrated \textbf{REST APIs} for real-time data visualization, improving usability for clinicians.}
+    \resumeItem{Conducted feedback sessions with \textbf{5+} doctors and \textbf{30+} patients, refining design decisions and improving product usability.}
+  \resumeItemListEnd
+\resumeSubHeadingListEnd
+
+% =====================
+\section{Projects}
+\resumeSubHeadingListStart
+
+\resumeProjectHeading
+  {\textbf{KisaanConnect: Farmer Collaboration Platform} $|$ React, Spring Boot, MySQL $|$ \href{https://github.com/Tarak2903/Farmer_Aid_Local_Backend}{\textbf{\underline{GitHub}}}}{Oct 2025 -- Dec 2025}
+\resumeItemListStart
+  \resumeItem{Developed a full-stack \textbf{web application} enabling farmers to list crops, discover nearby farmers, and form groups for collective selling.}
+  \resumeItem{Reduced manual farmer coordination steps by \textbf{10–20\%} by centralizing crop listings, group formation  into a single platform.}
+  \resumeItem{Designed and validated crop pooling logic using relational schemas and \textbf{30+} mock farmer records, improving simulated collective selling efficiency by \textbf{~10\%}.}
+\resumeItemListEnd
+
+\resumeProjectHeading
+  {\textbf{Foot Plantar Pressure Monitoring System} $|$ React, Spring Boot, MySQL $|$ \href{https://github.com/Tarak2903/FootSense_Fullstack_Cloud}{\textbf{\underline{GitHub}}}}{Dec 2024}
+\resumeItemListStart
+  \resumeItem{Engineered a plantar pressure monitoring \textbf{web application} to capture and analyze data from \textbf{100+ sessions}, aiding gait abnormality diagnosis.}
+  \resumeItem{Implemented automated PDF report generation and email delivery, reducing clinician reporting time by \textbf{40\%}.}
+  \resumeItem{Improved prototype usability based on feedback from \textbf{30+ patients}, optimizing workflow efficiency.}
+\resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+% =====================
+\section{Co-Curricular Activities}
+\resumeSubHeadingListStart
+
+\resumeProjectHeading
+  {\textbf{Algo Arena Programming Contest — Chandigarh University}}{Oct 2025}
+\resumeItemListStart
+  \resumeItem{Secured \textbf{2nd position} in a competitive programming contest focused on Data Structures and Algorithms.}
+\resumeItemListEnd
+
+\resumeProjectHeading
+  {\textbf{Vice-Chair — IEEE Computer Society CUSB, Chandigarh University}}{Mar 2025 -- Aug 2025}
+\resumeItemListStart
+  \resumeItem{Mentored \textbf{10+} juniors and organized coding events, fostering collaboration and leadership.}
+\resumeItemListEnd
+
+\resumeProjectHeading
+  {\textbf{Joint-Secretary — IEEE Computer Society CUSB, Chandigarh University}}{Aug 2024 -- Mar 2025}
+\resumeItemListStart
+  \resumeItem{Organized \textbf{5+} coding events with \textbf{300+} participants, increasing engagement by \textbf{65\%}.}
+\resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+\end{document}
